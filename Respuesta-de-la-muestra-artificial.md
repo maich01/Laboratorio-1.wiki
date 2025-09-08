@@ -1,0 +1,1 @@
+El resultado con datos inventados no tiene mucho sentido porque el modelo aprende solo ruido; si cambio una o más variables de la muestra, la predicción variará de forma aleatoria.
